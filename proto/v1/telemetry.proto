@@ -1863,3 +1863,9 @@ message TelemetryPayload_12597 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 19762
+message TelemetryPayload_4828 {
+  uint32 id = 1;
+  bool active = 2;
+}
