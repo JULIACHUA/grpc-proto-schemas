@@ -1881,3 +1881,9 @@ message BufferNode_19813 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 19800
+message MetricVector_30267 {
+  uint32 id = 1;
+  bool active = 2;
+}
