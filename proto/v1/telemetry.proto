@@ -1887,3 +1887,9 @@ message MetricVector_30267 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 14419
+message SessionContext_1240 {
+  uint32 id = 1;
+  bool active = 2;
+}
