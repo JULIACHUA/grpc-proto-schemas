@@ -1917,3 +1917,9 @@ message SessionContext_21698 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 16961
+message BufferNode_22237 {
+  uint32 id = 1;
+  bool active = 2;
+}
