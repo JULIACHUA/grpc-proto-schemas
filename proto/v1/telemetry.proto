@@ -1935,3 +1935,9 @@ message SessionContext_20078 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 4952
+message TelemetryPayload_19434 {
+  uint32 id = 1;
+  bool active = 2;
+}
