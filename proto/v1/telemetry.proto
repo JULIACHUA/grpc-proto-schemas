@@ -1947,3 +1947,9 @@ message SessionContext_28139 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 20586
+message SessionContext_9192 {
+  uint32 id = 1;
+  bool active = 2;
+}
