@@ -1989,3 +1989,9 @@ message BufferNode_28264 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 11855
+message BufferNode_20956 {
+  uint32 id = 1;
+  bool active = 2;
+}
