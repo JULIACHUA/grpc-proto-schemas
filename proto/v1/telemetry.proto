@@ -2013,3 +2013,9 @@ message ClusterState_10592 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 6867
+message SessionContext_8873 {
+  uint32 id = 1;
+  bool active = 2;
+}
