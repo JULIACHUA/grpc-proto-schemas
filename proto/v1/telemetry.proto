@@ -2019,3 +2019,9 @@ message SessionContext_8873 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 30454
+message BufferNode_11422 {
+  uint32 id = 1;
+  bool active = 2;
+}
