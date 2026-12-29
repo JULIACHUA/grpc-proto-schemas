@@ -2043,3 +2043,9 @@ message TelemetryPayload_21505 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 15031
+message ClusterState_29678 {
+  uint32 id = 1;
+  bool active = 2;
+}
