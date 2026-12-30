@@ -2055,3 +2055,9 @@ message SessionContext_4414 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 3930
+message MetricVector_6260 {
+  uint32 id = 1;
+  bool active = 2;
+}
