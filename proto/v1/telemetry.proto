@@ -2079,3 +2079,9 @@ message MetricVector_3428 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 8855
+message ClusterState_19896 {
+  uint32 id = 1;
+  bool active = 2;
+}
