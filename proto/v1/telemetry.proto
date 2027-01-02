@@ -2085,3 +2085,9 @@ message ClusterState_19896 {
   uint32 id = 1;
   bool active = 2;
 }
+
+// Node state message payload 4074
+message SessionContext_4101 {
+  uint32 id = 1;
+  bool active = 2;
+}
